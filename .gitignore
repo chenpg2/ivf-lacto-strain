@@ -1,0 +1,291 @@
+# ============================================================================
+# COS_project .gitignore
+# Vaginal Microbiome IVF Study - Git Ignore Configuration
+# ============================================================================
+
+# ============================================================================
+# Large Data Files (DO NOT COMMIT)
+# ============================================================================
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+*.bcf
+*.vcf
+*.vcf.gz
+
+# Reference genomes and databases
+*.fasta
+*.fa
+*.fna
+*.ffn
+*.faa
+*.gbk
+*.gff
+*.gtf
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.bz2
+*.xz
+
+# ============================================================================
+# Temporary and Cache Files
+# ============================================================================
+*.tmp
+*.temp
+*.cache
+*.log
+*.out
+*.err
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.Spotlight-V100
+.Trashes
+
+# ============================================================================
+# R Temporary Files
+# ============================================================================
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Rapp.history
+*_cache/
+/cache
+*.utf8.md
+*.knit.md
+.httr-oauth
+
+# ============================================================================
+# Python Temporary Files
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.env.local
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================================================
+# Sensitive Data and Credentials
+# ============================================================================
+*_secret*
+*_private*
+*_password*
+credentials.json
+config.json
+.env
+.env.local
+.env.*.local
+
+# ============================================================================
+# Large Output Files (Keep Scripts, Not Results)
+# ============================================================================
+# PDF outputs
+*.pdf
+!docs/*.pdf
+!references/*.pdf
+
+# Office documents
+*.pptx
+*.docx
+*.xlsx
+!docs/*.xlsx
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.svg
+!docs/figures/*.png
+!docs/figures/*.svg
+
+# Specific large files
+20260228*.pdf
+20260228*.pptx
+20260228*.jpg
+alpha_diversity_temporal_trajectories.pdf
+beta_distance_from_treatment_timepoints.pdf
+
+# ============================================================================
+# Analysis Output Directories (Data, Not Scripts)
+# ============================================================================
+# Keep scripts, ignore data outputs
+output/*/data/
+output/*/results/
+output/*/figures/*.pdf
+output/*/figures/*.png
+output/*/logs/*.log
+
+# Specific output subdirectories
+output/01hostremoved/
+output/02QC/
+output/03vmgc_analysis/data/
+output/03vmgc_analysis/results/
+output/04vmgc_diversity_analysis/data/
+output/04vmgc_diversity_analysis/results/
+output/composition_analysis/data/
+output/composition_analysis/results/
+output/CST/data/
+output/CST/results/
+output/cooccurrence_network_analysis/data/
+output/cooccurrence_network_analysis/results/
+output/functional_metabolome_analysis/data/
+output/functional_metabolome_analysis/results/
+output/MAGs_analysis/data/
+output/MAGs_analysis/results/
+output/microdiversity_analysis/*/data/
+output/microdiversity_analysis/*/results/
+output/clinical_association_analysis/data/
+output/clinical_association_analysis/results/
+output/T1_SNV_panel/data/
+output/T1_SNV_panel/results/
+output/T1_SNV_panel/models/
+
+# ============================================================================
+# Backup and Archive Directories (DO NOT COMMIT)
+# ============================================================================
+output/backup/
+归档/
+archive/
+old/
+*.bak
+*.backup
+*_old
+*_backup
+
+# ============================================================================
+# Metabolomics Raw Data (Too Large)
+# ============================================================================
+DZOE2024110828-b1-杨星-陈培根-全谱代谢-LCMS结题报告/
+DZOE2024110828-b1-杨星-陈培根-全谱代谢-LCMS结题报告.zip
+metabolites.txt
+metabolites_raw.txt
+
+# ============================================================================
+# IDE and Editor Configuration
+# ============================================================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.project
+.settings/
+.classpath
+
+# ============================================================================
+# System-specific Files
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# Project-specific Exclusions
+# ============================================================================
+# Agent and temporary directories
+.agent/
+.claude/
+.sisyphus/
+
+# Patent documents (keep in separate repo)
+专利申请*.docx
+专利申请*.md
+
+# ============================================================================
+# Keep Important Files (Override Above Rules)
+# ============================================================================
+# Keep README and documentation
+!README.md
+!CONTRIBUTING.md
+!LICENSE
+!AGENTS.md
+!docs/**/*.md
+!plan/**/*.md
+
+# Keep example data (small files only)
+!docs/examples/*.csv
+!docs/examples/*.txt
+
+# Keep scripts (all programming files)
+!**/*.R
+!**/*.py
+!**/*.sh
+!**/*.ipynb
+
+# Keep metadata (if not sensitive)
+!metadata_clinical.csv
+!subject_metadata_clean.csv
